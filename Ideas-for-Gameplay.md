@@ -1,0 +1,1 @@
+* Luring enemies to certain spots so you can teleport to a certain place
